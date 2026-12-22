@@ -1,0 +1,4 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0e16; }
+body { display: grid; place-items: center; }
+#game { width: min(100vw, calc(100vh * 16 / 9)); height: auto; display: block; cursor: pointer; }
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
